@@ -118,6 +118,7 @@
         
       </p>  
 
+      @if($featured_sections['home']->get('home-featured'))
       <div>
 
         <div class="flex gap-2">
@@ -139,12 +140,13 @@
               </x-cards.media-icon>
             </div>
             
-
           @endforeach
 
         </div>
 
       </div>
+      @endif
+      
     </x-layout.container>
 
 
