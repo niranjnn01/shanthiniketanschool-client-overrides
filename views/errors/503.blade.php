@@ -49,7 +49,7 @@ src="https://www.facebook.com/tr?id=990338453326611&ev=PageView&noscript=1"
             <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-center">
                 <a href="/" class="flex items-center">
                     <img
-                        src="logo.png"
+                        src="storage/logo.png"
                         alt="Shanthiniketan School"
                         class="h-36 w-auto object-contain"
                     >
