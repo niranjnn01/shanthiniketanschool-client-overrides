@@ -13,7 +13,7 @@
             <p class="mt-3 text-xl mb-10">A Loving Family of Happy Learners and High Achievers</p>
 
 
-            <p class="text-xl ">Admissions Open – 
+            <p class="text-xl ">Admissions Open : 
 
               <x-alpine.button 
                 variant="success"
@@ -57,10 +57,11 @@
   </section>
 
   <!-- Admissions -->
-  <section class="py-16">
 
-    <div class="mb-15">
-      <x-headings.two>Admissions Open</x-headings.two>
+  <section class="my-16">
+
+    <div class="py-20 bg-primary text-primary-foreground">
+      <x-headings.two class="text-primary-foreground">Admissions Open</x-headings.two>
       
 
       <p class="text-center mb-6 text-2xl">
@@ -69,7 +70,7 @@
       </p>
       <p class="text-center">
                 <x-alpine.button 
-                variant="success"
+                variant="warning"
                 size="xl"
                   
                   @click="$store.modal.open('admission-enquiry')"
@@ -80,29 +81,47 @@
       </p>
 
     </div>
-    
-    
+  </section>
+
+  <section class="py-20">
+   
 
     <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 lg:grid-cols-2">
-      <div>
-    
-        <h4 class="mb-3 mt-10 text-lg font-semibold">Plus One – Subject Combinations</h4>
-        <ul class="grid grid-cols-2 gap-2 text-sm font-semibold text-brand">
-          <li class="rounded bg-white px-3 py-2 shadow-sm">Bio-Maths</li>
-          <li class="rounded bg-white px-3 py-2 shadow-sm">Bio-Malayalam</li>
-          <li class="rounded bg-white px-3 py-2 shadow-sm">Computer Science</li>
-          <li class="rounded bg-white px-3 py-2 shadow-sm">Commerce</li>
-          <li class="rounded bg-white px-3 py-2 shadow-sm">Bio-Computer Science</li>
-          <li class="rounded bg-white px-3 py-2 shadow-sm">Computer Science-Maths</li>
-        </ul>
 
-        <h4 class="mb-3 mt-8 text-lg font-semibold">Skill subjects from Std VI to XII</h4>
-        <p>Artificial Intelligence, Art &amp; Craft, Yoga, Information Technology</p>
+      <div class="flex flex-col gap-5">
 
-        <h4 class="mb-2 mt-8 text-lg font-semibold">Age limit for LKG</h4>
-        <p>Should have completed 3 years and 6 months on 1st of June 2026.</p>
+        <div>
+          <x-headings.four class="text-start mb-0">
+            Plus One – Subject Combinations
+          </x-headings.four>
+
+          <ul class="grid grid-cols-2 gap-3 text-sm font-semibold text-brand my-2">
+            <li class="border border-priamry rounded bg-background px-3 py-2">Bio-Maths</li>
+            <li class="border border-priamry rounded bg-background px-3 py-2">Bio-Malayalam</li>
+            <li class="border border-priamry rounded bg-background px-3 py-2">Computer Science</li>
+            <li class="border border-priamry rounded bg-background px-3 py-2">Commerce</li>
+            <li class="border border-priamry rounded bg-background px-3 py-2">Bio-Computer Science</li>
+            <li class="border border-priamry rounded bg-background px-3 py-2">Computer Science-Maths</li>
+          </ul>
+        </div>
+
+        <div>
+          <x-headings.four class="text-start mb-0">
+            Skill subjects from Std VI to XII
+          </x-headings.four>
+          <p>Artificial Intelligence, Art &amp; Craft, Yoga, Information Technology</p>
+        </div>
+
+        <div>  
+          <x-headings.four class="text-start mb-0">
+            Age limit for LKG
+            </x-headings.four>
+          <p>Should have completed 3 years and 6 months on 1st of June 2026.</p>
+        </div>
+
       </div>
-      <img src="http://abc.shanthiniketanschool.com/asset/client/img/admissions-open.jpeg" alt="Admissions open 2026-27" class="w-full rounded-lg shadow-lg">
+      
+      <img src="{{ tenant_asset('images/admissions-open.jpeg') }}" alt="Admissions open 2026-27" class="w-full rounded-lg shadow-lg">
     </div>
 
   </section>
@@ -121,14 +140,14 @@
       @if($featured_sections['home']->get('home-featured'))
       <div>
 
-        <div class="flex gap-2">
+        <div class="flex gap-5">
 
           @foreach ( $featured_sections['home']->get('home-featured')->items as $item )
         
             <div class="flex-1">
-              <x-cards.media-icon icon="home">
+              <x-cards.media-icon-modern icon="home">
 
-                  <x-slot:title>
+                  <x-slot:title> 
                       {{ $item->title }}
                   </x-slot:title>
 
@@ -137,7 +156,7 @@
                   </x-slot:description>
 
 
-              </x-cards.media-icon>
+              </x-cards.media-icon-modern>
             </div>
             
           @endforeach
@@ -169,7 +188,7 @@
       <div class="flex-1">
 
         
-        <x-image src="http://abc.shanthiniketanschool.com/asset/client/site_images/science-exibition.jpg" alt="Students at the science exhibition" class="h-full w-full rounded-lg shadow-lg" />
+        <x-image src="{{ tenant_asset('images/science-exibition.jpg') }}" alt="Students at the science exhibition" class="h-full w-full rounded-xl shadow-lg" />
 
       </div>
     </div>
@@ -196,7 +215,7 @@
       <div class="flex-1 order-0 md:order-0">
 
         
-        <x-image src="http://abc.shanthiniketanschool.com/asset/client/site_images/science-exibition.jpg" alt="Students at the science exhibition" class="h-full w-full rounded-lg shadow-lg" />
+        <x-image src="{{ tenant_asset('images/learning.jpg') }}" alt="Students at the science exhibition" class="h-full w-full rounded-xl shadow-lg" />
 
       </div>
     </div>

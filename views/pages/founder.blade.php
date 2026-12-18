@@ -9,8 +9,9 @@
     
 
     <div class="flex flex-col md:flex-row mb-20 gap-8">
-        <div class="w-1/5">
-            <x-image src="http://abc.shanthiniketanschool.com/asset/client/img/nirmala_a.jpg" class="w-60"/>
+        <div class="">
+            
+            <x-image  class="w-60" src="{{ tenant_asset('images/nirmala_a.jpg') }}"/>
         </div>
         <div class="w-2/3">
             <h4 class="font-bold">Nirmala A</h4>
@@ -21,8 +22,9 @@
         </div>
     </div>
     <div class="flex flex-col md:flex-row mb-20 gap-8">
-        <div class="w-1/5 order-0 md:order-1 flex justify-end">
-            <x-image src="http://abc.shanthiniketanschool.com/asset/client/img/arjun_sivakumar.jpg" class="w-60"/>
+        <div class=" order-0 md:order-1 flex justify-end">
+            <x-image  class="" src="{{ tenant_asset('images/arjun_sivakumar.jpg') }}"/>
+            
         </div>
         <div class="w-2/3 order-1 md:order-0">
             <h4 class="font-bold">Arjun Sivakumar</h4>

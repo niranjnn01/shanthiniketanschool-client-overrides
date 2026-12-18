@@ -17,10 +17,12 @@
         
         <div class="flex flex-col md:flex-row gap-5">
             <div class="md:flex-1">
-                <x-image src="http://abc.shanthiniketanschool.com/asset/client/site_images/areal_view.jpg"/>
+                <x-image src="{{ tenant_asset('images/areal_view.jpg') }}"/>
+                
             </div>
             <div class="md:flex-1">
-                <x-image src="http://abc.shanthiniketanschool.com/asset/client/site_images/school_courtyard.jpg"/>
+                <x-image  class="h-full" src="{{ tenant_asset('images/school_courtyard.jpg') }}"/>
+                
             </div>
             
         </div>
@@ -32,10 +34,11 @@
             </p>
         </div>
 
-        <div>
-            <x-image class="mx-auto" src="http://abc.shanthiniketanschool.com/asset/client/site_images/achievers-2018.jpg"/>
+        <div class="mb-10">
+            
+            <x-image  class="mx-auto" src="{{ tenant_asset('images/achievers-2018.jpg') }}"/>
         </div>
-        <div class="text-secondary/70 text-center mt-3 mb-10">Our Happy High Achievers, 2018.</div>
+
 
         <div class="mb-10">
             <h4 class="mb-3 text-xl font-bold">Our Philosophy: the ‘Shanthiniketan Way’</h4>
@@ -48,7 +51,8 @@
         
         <div class="flex gap-5">
             <div class="flex flex-col w-1/3">
-                <x-image src="http://abc.shanthiniketanschool.com/asset/client/img/nirmala_a.jpg"/>
+                <x-image  class="mx-auto" src="{{ tenant_asset('images/nirmala_a.jpg') }}"/>
+                
                 <div class="text-secondary/70 text-center mt-3 mb-10">Our Founder</div>
             </div>
             <div class="flex flex-col gap-3 justify-center w-2/3">
@@ -69,10 +73,12 @@
 
         <div class="mb-10 flex flex-col md:flex-row gap-5">
             <div class="md:flex-1">
-                <x-image src="http://abc.shanthiniketanschool.com/asset/client/site_images/happy_learners.jpg"/>
+                <x-image  class="h-full" src="{{ tenant_asset('images/happy_learners.jpg') }}"/>
+                
             </div>
             <div class="md:flex-1">
-                <x-image src="http://abc.shanthiniketanschool.com/asset/client/site_images/student_craft.jpg"/>
+                <x-image  class="h-full" src="{{ tenant_asset('images/student_craft.jpg') }}"/>
+                
             </div>
         </div>
 
