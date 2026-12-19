@@ -31,6 +31,30 @@
             "page_heading" : "Mandatory Disclosure",
             "page_title" : "Mandatory Disclosure"
         }
+    },
+
+    {
+        "uri": "our-team",
+        "method": "GET",
+        "action": "CustomRoutesController",
+        "middleware": ["web"],
+        "params": {
+            "view": "pages.our-team",
+            "page_heading" : "Our Team",
+            "page_title" : "Our Team"
+        }
+    },
+
+    {
+        "uri": "transfer-certificate",
+        "method": "GET",
+        "action": "CustomRoutesController",
+        "middleware": ["web"],
+        "params": {
+            "view": "pages.transfer-certificate",
+            "page_heading" : "Transfer Certificate",
+            "page_title" : "Transfer Certificate"
+        }
     }
 
     
